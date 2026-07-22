@@ -1,0 +1,12 @@
+{
+  "name": "diksha-testimonial-manager",
+  "version": "1.0.0",
+  "description": "Custom Gutenberg block plugin for managing and displaying client testimonials.",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

@@ -1,0 +1,127 @@
+.dtp-carousel {
+	position: relative;
+	margin: 24px 0;
+}
+
+.dtp-carousel-track {
+	display: flex;
+	gap: 20px;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scroll-behavior: smooth;
+	padding: 4px 4px 4px;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none; /* Firefox */
+	-ms-overflow-style: none; /* old Edge/IE */
+}
+
+.dtp-carousel-track::-webkit-scrollbar {
+	display: none; /* Chrome, Safari, new Edge */
+}
+
+/* Show ~2.3 cards at a time on desktop so there's always a "peek" of the
+   next card — this keeps the carousel meaningfully scrollable even with
+   just a few testimonials, instead of everything fitting at once. */
+.dtp-testimonial-card {
+	flex: 0 0 calc((100% - 40px) / 2.3);
+	min-width: 260px;
+	scroll-snap-align: start;
+	border: 1px solid #e3e5e9;
+	border-radius: 10px;
+	padding: 20px;
+	background: #fff;
+}
+
+.dtp-testimonial-stars {
+	color: #f5a623;
+	font-size: 1rem;
+	letter-spacing: 2px;
+	margin-bottom: 10px;
+}
+
+.dtp-testimonial-quote {
+	margin: 0 0 16px;
+	font-style: italic;
+	color: #2b2b2b;
+}
+
+.dtp-testimonial-footer {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.dtp-testimonial-avatar img {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.dtp-testimonial-name {
+	display: block;
+	font-style: normal;
+	font-weight: 600;
+	font-size: 0.9rem;
+}
+
+.dtp-testimonial-role {
+	display: block;
+	font-size: 0.8rem;
+	color: #6b6b6b;
+}
+
+.dtp-carousel-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	border: 1px solid #e3e5e9;
+	background: #fff;
+	font-size: 1.5rem;
+	line-height: 1;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	transition: background-color 0.15s ease, opacity 0.15s ease;
+	z-index: 2;
+}
+
+.dtp-carousel-nav:hover {
+	background: #f6f7f9;
+}
+
+.dtp-carousel-nav[disabled] {
+	opacity: 0.3;
+	cursor: default;
+	pointer-events: none;
+}
+
+.dtp-carousel-prev {
+	left: -20px;
+}
+
+.dtp-carousel-next {
+	right: -20px;
+}
+
+.dtp-empty {
+	color: #6b6b6b;
+	font-style: italic;
+}
+
+@media (max-width: 780px) {
+	.dtp-testimonial-card {
+		flex-basis: calc(100% - 60px);
+	}
+	.dtp-carousel-prev {
+		left: 0;
+	}
+	.dtp-carousel-next {
+		right: 0;
+	}
+}
