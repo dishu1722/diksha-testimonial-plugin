@@ -36,15 +36,9 @@ diksha-testimonial-plugin/
 ## Setup
 
 1. Copy this folder into `wp-content/plugins/`
-2. Install and build the block's JS:
-   ```bash
-   npm install
-   npm run build
-   ```
-   This compiles `src/testimonial-block/index.js` into `build/testimonial-block/`, which is what the PHP `register_block_type()` call points to.
-3. Activate **Diksha Testimonial Manager** under Plugins in the WordPress dashboard
-4. Add a few entries under the new **Testimonials** menu item (client name, role, star rating, and the quote itself as the post content)
-5. In any page/post, add the **Testimonial Grid** block and adjust how many to show via the block's Inspector panel
+2. Activate **Diksha Testimonial Manager** under Plugins in the WordPress dashboard
+3. Add a few entries under the new **Testimonials** menu item (client name, role, star rating, and the quote itself as the post content)
+4. In any page/post, add the **Testimonial Grid** block and adjust how many to show via the block's Inspector panel
 
 ## What I'd add next
 
